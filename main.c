@@ -17,6 +17,7 @@ int main()
             printf("* ");
         }
         printf("\n");
+        p
     }
 
     return 0;
