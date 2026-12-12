@@ -11,24 +11,16 @@ bool palindrome(int a) {
     }
     if (rev == a)
         return true;
-
     else
-
         return false;
 }
 
 int main() {
     int a;
-
     printf("Enter the Number:");
-
     scanf("%d", &a);
-
     if (palindrome(a))
-
         printf("%d is Palindrome", a);
-
     else
-
         printf("%d is Not a Palindrome", a);
 }
