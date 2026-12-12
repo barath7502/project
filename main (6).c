@@ -2,7 +2,8 @@
 
 int main()
 {
-    int n=5;
+    int n=6;
+    printf("%d", n&1 );
     
     return 0;
 }
