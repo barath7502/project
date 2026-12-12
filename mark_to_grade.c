@@ -23,6 +23,6 @@ int main()
 { int a;
     printf("Enter your mark:");
     scanf("%d",&a);
-    grade(;
+    grade(a);
     return 0;
 }
