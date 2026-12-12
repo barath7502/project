@@ -36,45 +36,45 @@ int main() {
     switch (c) {
         case 'A':
 
-            printf("Sum of %d and %d is %d\n", a, b, add(a, b));
+        printf("Sum of %d and %d is %d\n", a, b, add(a, b));
 
-            goto enter;
+        goto enter;
 
         case 'B':
 
-            printf("Sub of %d and %d is %d\n", a, b, sub(a, b));
+        printf("Sub of %d and %d is %d\n", a, b, sub(a, b));
 
-            goto enter;
+        goto enter;
 
         case 'C':
 
-            printf("Multiply of %d and %d is %d\n", a, b, mul(a, b));
+        printf("Multiply of %d and %d is %d\n", a, b, mul(a, b));
 
-            goto enter;
+        goto enter;
 
         case 'D':
 
-            if (b == 0) {
+        if (b == 0) {
             printf("Not Divisible by Zero\n");
 
             goto enter;
-            } else {
+        } else {
             printf("Division of %d and %d is %d\n", a, b, div(a, b));
 
             goto enter;
-            }
+        }
 
         case 'E':
 
-            printf("Exit\n");
+        printf("Exit\n");
 
-            goto enter;
+        goto enter;
 
         default:
 
-            printf("Invalid Input\n");
+        printf("Invalid Input\n");
 
-            goto enter;
+        goto enter;
     }
 
     return 0;
