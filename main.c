@@ -7,6 +7,7 @@ Code, Compile, Run and Debug online from anywhere in world.
 
 *******************************************************************************/
 #include <stdio.h>
+#include <stdlib.h>
 
 void app() {
     printf("Hello");
@@ -16,5 +17,5 @@ void main()
 {
 	app();
 	printf("");
-	sc
+	abs()
 }
