@@ -8,7 +8,6 @@ int main()
 	}
 	else {
 		printf("EVEN");   
-	}
-    
+	} 
     return 0;
 }
