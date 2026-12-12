@@ -17,7 +17,6 @@ void main()
 {
 	app();
 	
-	printf("");
-	scanf("", &);
-	abs()
+	printf("");
+
 }
