@@ -16,4 +16,5 @@ void main()
 {
 	app();
 	printf("");
+	sc
 }
