@@ -15,4 +15,5 @@ void app() {
 void main()
 {
  app();
+ printf("");
 }
