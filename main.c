@@ -8,6 +8,7 @@ Code, Compile, Run and Debug online from anywhere in world.
 *******************************************************************************/
 #include <stdio.h>
 #include <stdlib.h>
+#include <math.h>
 
 void app() {
     printf("Hello");
@@ -17,5 +18,6 @@ void main()
 {
 	app();
 	printf("");
-
+	scanf("", &);
+	abs()
 }
