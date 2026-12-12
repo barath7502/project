@@ -5,15 +5,11 @@
 bool palindrome(int a) {
     int rev = 0, c;
     c = a;
-
     while (c > 0) {
         rev = (rev * 10) + (c % 10);
-
         c /= 10;
     }
-
     if (rev == a)
-
         return true;
 
     else
