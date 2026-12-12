@@ -1,5 +1,6 @@
 #include <stdio.h>
 // Call by Value
+
 void swapValue(int a, int b) {
     int temp = a;
     a = b;
@@ -7,6 +8,7 @@ void swapValue(int a, int b) {
 
     printf("Inside swapValue (Call by Value): a = %d, b = %d\n", a, b);
 }
+
 // Call by Reference
 void swapReference(int *a, int *b) {
     int temp = *a;
@@ -15,6 +17,7 @@ void swapReference(int *a, int *b) {
 
     printf("Inside swapReference (Call by Reference): a = %d, b = %d\n", *a, *b);
 }
+
 int main() {
     int x = 10, y = 20;
     printf("DARUN D R\n");
