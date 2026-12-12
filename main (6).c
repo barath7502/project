@@ -7,7 +7,7 @@ int main()
         printf("ODD");  
 	}
 	else {
-		printf("Odd");   
+		printf("EVEN");   
 	}
     
     return 0;
