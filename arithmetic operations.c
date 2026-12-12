@@ -1,7 +1,6 @@
 #include <stdio.h>
 
-int main()
-{
+int main() {
     int a, b;
 
     // Input two integers
@@ -14,17 +13,12 @@ int main()
     printf("Multiplication = %d\n", a * b);
 
     // Division and modulo (check to avoid divide by zero)
-    if (b != 0)
-    {
+    if (b != 0) {
         printf("Division = %d\n", a / b);
         printf("Modulo = %d\n", a % b);
-    }
-    else
-    {
+    } else {
         printf("Division and Modulo not possible (division by zero)\n");
     }
 
     return 0;
 }
-
-

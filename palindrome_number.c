@@ -4,7 +4,6 @@
 
 bool palindrome(int a) {
     int rev = 0, c;
-
     c = a;
 
     while (c > 0) {
