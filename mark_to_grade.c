@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include <stdlib.h>
 int grade(int a)
 {if (0<=a && a<=100)
     { if(a<=100 && a>90)
@@ -22,6 +23,6 @@ int main()
 { int a;
     printf("Enter your mark:");
     scanf("%d",&a);
-    grade(a);
+    grade(;
     return 0;
 }
