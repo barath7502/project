@@ -2,9 +2,9 @@
 
 int main()
 {
-    int n=6;
+    int n=5;
     if (n&1) {
-        printf("Even");  
+        printf("ODD");  
 	}
 	else {
 		printf("Odd");   
