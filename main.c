@@ -12,7 +12,7 @@ void app() {
     printf("Hello");
 }
 
-void main()
+iny main()
 {
- app()
+ app();
 }
