@@ -8,7 +8,7 @@ Code, Compile, Run and Debug online from anywhere in world.
 *******************************************************************************/
 #include <stdio.h>
 
-int main()
+void main()
 {
     int n=3;
     int m=3;
@@ -20,5 +20,4 @@ int main()
         
     }
 
-    return 0;
 }
