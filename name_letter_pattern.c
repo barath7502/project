@@ -5,16 +5,15 @@ int main() {
 
     for (i = 1; i <= n; i++) {
         for (j = 1; j <= n; j++) {
-            if (j == 1 || (i == 1 && j < n) || (i == n && j < n) || (j == n && i > 1 && i < n)) printf("* ");
+            if (j == 1 || (i == 1 && j < n) || (i == n && j < n) || (j == n && i > 1 && i < n))
+                printf("* ");
 
-            else printf("  ");
-
+            else
+                printf("  ");
         }
 
         printf("\n");
-
     }
 
     return 0;
-
 }
