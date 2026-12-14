@@ -1,8 +1,14 @@
 #include <stdio.h>
 #include <stdbool.h>
 
-// Function to calculate the sum of digits of a number
+// Function prototypes
 
+int sum_of_digits(int n);
+int sum_of_prime_factors(int n);
+bool is_prime(int n);
+bool is_smith_number(int n);
+
+// Function to calculate the sum of digits of a number
 int sum_of_digits(int n) {
     int sum = 0;
     while (n > 0) {
@@ -15,11 +21,8 @@ int sum_of_digits(int n) {
 // Function to calculate the sum of digits of all prime factors of a number
 int sum_of_prime_factors(int n) {
     int sum = 0;
-    int original = n;
     int factor = 2;
 
-    // Check if n is prime (Smith numbers cannot be prime)
-    // But for factorization, we count factors properly.
     while (factor * factor <= n) {
         while (n % factor == 0) {
             sum += sum_of_digits(factor);
@@ -28,7 +31,7 @@ int sum_of_prime_factors(int n) {
         factor++;
     }
 
-    // If n is still greater than 1, the remaining part is prime
+    // If n is still greater than 1, the remaining part is a prime factor
     if (n > 1) {
         sum += sum_of_digits(n);
     }
@@ -40,8 +43,13 @@ int sum_of_prime_factors(int n) {
 bool is_prime(int n) {
     if (n <= 1)
         return false;
-    for (int i = 2; i * i <= n; i++) {
-        if (n % i == 0)
+    if (n <= 3)
+        return true;
+    if (n % 2 == 0 || n % 3 == 0)
+        return false;
+
+    for (int i = 5; i * i <= n; i += 6) {
+        if (n % i == 0 || n % (i + 2) == 0)
             return false;
     }
     return true;
@@ -49,8 +57,8 @@ bool is_prime(int n) {
 
 // Function to check if a number is a Smith number
 bool is_smith_number(int n) {
-    // Prime numbers are generally not considered Smith numbers
-    if (n <= 3 || is_prime(n)) {
+    // Smith numbers must be composite (non-prime) integers greater than 1
+    if (n <= 1 || is_prime(n)) {
         return false;
     }
 

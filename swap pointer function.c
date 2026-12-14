@@ -9,7 +9,7 @@ void swap(int *a,int *b)
 }
 int main()
 {
-    int x = 10, y = 20;
+    int x = 90, y = 00;
     printf("Before swapping: %d %d\n", x, y);
     swap(&x, &y);
     printf("After swapping: %d %d\n", x, y);
