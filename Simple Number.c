@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 
 int singleNumber(int *a, int n) {
@@ -10,7 +11,12 @@ int singleNumber(int *a, int n) {
     return unique;
 }
 
+struct A{
+    
+};
+
 int main() {
+    struct A;
     int arr[] = {4, 1, 4, 1, 2};
     int n = sizeof(arr) / sizeof(arr[0]);
 
@@ -19,4 +25,5 @@ int main() {
     printf("The single number is: %d\n", result);
 
     return 0;
+    
 }
