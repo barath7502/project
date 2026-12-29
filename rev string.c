@@ -1,17 +1,25 @@
 #include <stdio.h>
 #include <string.h>
-int main() {
-    char str[100];
-    int i, length;
-    printf("Enter a string: ");
-    gets(str);   // For Turbo C (use fgets in modern C)
 
-    length = strlen(str);
+int main(void) {
+    char str[100];
+
+    printf("Enter a string: ");
+    if (fgets(str, sizeof(str), stdin) == NULL) {
+        return 1;
+    }
+
+    // Remove trailing newline if present
+    str[strcspn(str, "\n")] = '\0';
 
     printf("Reversed string: ");
-
-    for(i = length - 1; i >= 0; i--) {
-        printf("%c", str[i]);
+    for (int i = (int)strlen(str) - 1; i >= 0; i--) {
+        putchar(str[i]);
     }
-return 0;
+    putchar('\n');
+    
+    
+
+    return 0;
+	   
 }

@@ -1,5 +1,5 @@
-#include <stdio.h>
 #include <stdbool.h>
+#include <stdio.h>
 
 // Function prototypes
 
@@ -54,6 +54,7 @@ bool is_prime(int n) {
     }
     return true;
 }
+
 
 // Function to check if a number is a Smith number
 bool is_smith_number(int n) {

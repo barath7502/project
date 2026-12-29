@@ -1,22 +1,24 @@
 #include <stdio.h>
-#include <string.h>
 
 struct Employee {
-    char Name[50];
+    char name[50];
     int age;
-    
-    float gh;
+    float hours_worked;
 };
+
 union EEEmployee {
     int age;
-    float gh;
-    char Name[50];
+    float hours_worked;
+    char name[50];
 };
-int main() {
-    struct Employee a;
-    printf("%d", sizeof(a));
 
-    union EEEmployee b;
-    printf("\n %d", sizeof(b));
+int main(void) {
+    struct Employee emp;
+    printf("Size of struct Employee: %zu bytes\n", sizeof(emp));
+
+    union EEEmployee union_emp;
+    printf("Size of union EEEmployee: %zu bytes\n", sizeof(union_emp));
+    
+
     return 0;
 }
